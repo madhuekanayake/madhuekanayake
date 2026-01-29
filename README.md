@@ -11,7 +11,7 @@
 | --- | --- |
 | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=madhuekanayake&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=madhuekanayake&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
 
-- 🌱 I’m currently learning **MERN Stack, Laravel**
+- 🌱 I’m currently learning **Spring Boot, Java**
 
 
 - 📫 How to reach me **nisansalaekanayake73@gmail.com**
